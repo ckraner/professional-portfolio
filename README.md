@@ -1,4 +1,4 @@
-# Chris Kranner's Portfolio
+# Chris Kraner's Portfolio
 
 **I like building things that make life a little clearer. This portfolio gathers some tools, analyses, and experiments where I’ve done exactly that.**
 
